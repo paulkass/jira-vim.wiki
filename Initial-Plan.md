@@ -36,9 +36,16 @@ The Python code will be located in three directories:
 
 The first two are self-explanatory. The `python/common` directory will contain general code that will be used for both the boards and the issues views.
 
-##### python/common
+#### python/common
 
-TODO
+* The `connection.py` file will provide a `Connection` object to anyone that calls the `getConnection` method.
+
+##### Connection Class
+
+The `Connection` class will have the following methods:
+* `__init__(name, username, password)`: This is the constructor method for this class. It accepts the name of the Jira Server that your work is hosted on, and your credentials to access this server.
+* `__constructUrl(name)`: This is a private sj
+
 
 ## Display Format 
 
